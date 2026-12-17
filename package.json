@@ -1,5 +1,5 @@
 {
-  "name": "dsh-skill-guide",
+  "name": "@fangjinlyx/dsh-skill-guide",
   "version": "1.0.0",
   "type": "module",
   "description": "A Chinese guide for the skills installed in DeepSeek Harness.",

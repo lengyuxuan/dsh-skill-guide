@@ -1,12 +1,18 @@
-# 技能导读（dsh-skill-guide）
+# 技能导读（@fangjinlyx/dsh-skill-guide）
 
 把 DeepSeek Harness（DSH）已安装的 skill 变成可以直接上手的中文导读卡。
 
 「技能导读」在 DSH 侧栏「技能中心」下方打开，按「全局」和「当前工作区」显示；每张卡说明用途、适用场景、可以直接复制的中文请求、使用前准备、预期结果与注意事项，并保留原始名称、描述、来源和原文入口。
 
+npm 包：[`@fangjinlyx/dsh-skill-guide`](https://www.npmjs.com/package/@fangjinlyx/dsh-skill-guide)
+
 ## 安装
 
 要求 DSH `^0.3.0-rc.3`。
+
+在 DSH 的插件管理器中，把 `@fangjinlyx/dsh-skill-guide` 作为 bundle 安装并启用（等价于把该包名作为 `plugin_manager.install_bundle` 的目标）。
+
+也可以从仓库本地安装：
 
 1. 克隆仓库：
 

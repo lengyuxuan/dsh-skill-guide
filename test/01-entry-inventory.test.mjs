@@ -12,7 +12,7 @@ test('01: bundle manifest declares a localized DSH bundle with a client half and
   const zh = JSON.parse(await readFile(join(root, 'locale/zh.json'), 'utf8'))
   const en = JSON.parse(await readFile(join(root, 'locale/en.json'), 'utf8'))
   const icon = await readFile(join(root, 'icon.svg'), 'utf8')
-  assert.equal(manifest.name, 'dsh-skill-guide')
+  assert.equal(manifest.name, '@fangjinlyx/dsh-skill-guide')
   assert.equal(manifest.license, 'MIT')
   assert.equal(manifest.repository.url, 'git+https://github.com/lengyuxuan/dsh-skill-guide.git')
   assert.equal(manifest.dsh.bundle.patch, './cordis.patch.yml')
@@ -25,7 +25,8 @@ test('01: bundle manifest declares a localized DSH bundle with a client half and
   assert.match(zh.meta.description, /技能导读/)
   assert.match(icon, /<svg[^>]+viewBox="0 0 36 36"/)
   assert.match(await readFile(join(root, 'cordis.patch.yml'), 'utf8'), /id: skill-guide/)
-  assert.match(await readFile(join(root, 'cordis.patch.yml'), 'utf8'), /name: dsh-skill-guide/)
+  assert.match(await readFile(join(root, 'cordis.patch.yml'), 'utf8'), /name: '@fangjinlyx\/dsh-skill-guide'/)
+  assert.match(await readFile(join(root, 'client.js'), 'utf8'), /id: '@fangjinlyx\/dsh-skill-guide'/)
 })
 
 test('01: global and workspace blocks partition, sort, count and mark overrides without model calls', async (t) => {
