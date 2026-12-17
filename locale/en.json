@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Skill guide",
+    "description": "Turns skills installed in DSH into plain-language Chinese guide cards. Open Skill guide below Skill center in the sidebar to browse the global and current-workspace blocks, search and filter them. A model is called only after you click update, regenerate all, or regenerate one entry; the selected DSH-configured summary model receives the corresponding skill definition. Guide records live in a plugin-owned JSON file for this profile."
+  }
+}

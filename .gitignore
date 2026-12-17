@@ -1,0 +1,13 @@
+node_modules/
+coverage/
+.env
+.env.*
+*.log
+*.tgz
+Thumbs.db
+.DS_Store
+
+# Profile-specific runtime data, never part of the plugin source.
+skill-guide-data/
+skill-guide.json
+*.tmp

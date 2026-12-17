@@ -1,0 +1,64 @@
+{
+  "name": "dsh-skill-guide",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A Chinese guide for the skills installed in DeepSeek Harness.",
+  "license": "MIT",
+  "author": "lengyuxuan",
+  "homepage": "https://github.com/lengyuxuan/dsh-skill-guide#readme",
+  "bugs": {
+    "url": "https://github.com/lengyuxuan/dsh-skill-guide/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lengyuxuan/dsh-skill-guide.git"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "skills",
+    "chinese"
+  ],
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "src",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "^25.0.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}
